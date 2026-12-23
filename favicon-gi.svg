@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 768 768">
+  <title>GI</title>
+  <circle cx="384" cy="384" r="384" fill="white"/>
+  <g transform="translate(78 111)" fill="black">
+    <path d="M458 71A273 273 0 1 0 379 517V395C267 485 114 414 114 273S271 59 379 149V71Z"/>
+    <path d="M385 76H593V148H542V454H593V526H385V454H434V148H385Z" stroke="white" stroke-width="16" paint-order="stroke"/>
+    <path d="M424 235H486V457H379V441H470V251H424Z" fill="white"/>
+    <path d="M266 243H478V449H379V337H266Z"/>
+  </g>
+</svg>
